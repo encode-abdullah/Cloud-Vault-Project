@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row justify-content-center mt-5">
+  <div class="col-md-4">
+    <div class="card p-4">
+      <div class="text-center mb-4">
+        <i class="bi bi-cloud-lock-fill text-primary" style="font-size:3rem;"></i>
+        <h4 class="mt-2 fw-bold">Welcome Back</h4>
+        <p class="text-muted">Sign in to your cloud storage</p>
+      </div>
+      <form method="POST">
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Username</label>
+          <div class="input-group">
+            <span class="input-group-text"><i class="bi bi-person"></i></span>
+            <input name="username" class="form-control" placeholder="Enter username" required autofocus>
+          </div>
+        </div>
+        <div class="mb-4">
+          <label class="form-label fw-semibold">Password</label>
+          <div class="input-group">
+            <span class="input-group-text"><i class="bi bi-lock"></i></span>
+            <input name="password" type="password" class="form-control" placeholder="Enter password" required>
+          </div>
+        </div>
+        <button class="btn btn-primary w-100 py-2 fw-semibold">
+          <i class="bi bi-box-arrow-in-right me-2"></i>Login
+        </button>
+      </form>
+      <hr>
+      <p class="text-center mb-0">Don't have an account? <a href="/register">Register here</a></p>
+    </div>
+  </div>
+</div>
+{% endblock %}
